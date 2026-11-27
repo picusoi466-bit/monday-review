@@ -1,4 +1,8 @@
-"""Monday review entry: writes one funny line to /output/entry.txt."""
+"""Monday review entry for make.fun.
+
+Writes one funny line (under 200 characters) to /output/entry.txt.
+The line is a one-star review of my own Monday, concrete details included.
+"""
 
 import os
 
